@@ -4,4 +4,5 @@
 
 - ### [Assignment 1](https://github.com/pokai-huang0828/cstp2104/wiki/Assignment-1)
 - ### [Assignment 2](https://github.com/pokai-huang0828/cstp2104/wiki/Assignment-2)
+- ### [Assignment 3](https://github.com/pokai-huang0828/cstp2104/wiki/Assignment-3)
 
