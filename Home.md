@@ -5,3 +5,4 @@
 - ### [Assignment 2](https://github.com/pokai-huang0828/cstp2104/wiki/Assignment-2) 🚙
 - ### [Assignment 3](https://github.com/pokai-huang0828/cstp2104/wiki/Assignment-3) 📈
 - ### [Assignment 4](https://github.com/pokai-huang0828/cstp2104/wiki/Assignment-4) 🧾
+- ### [Assignment 5](https://github.com/pokai-huang0828/cstp2104/wiki/Assignment-5) 🧾
